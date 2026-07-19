@@ -1,0 +1,13 @@
+# Dependencies
+node_modules
+
+# Environment Variables (CRITICAL)
+.env
+
+# Upload Storage (Don't commit uploaded files)
+uploads/
+
+# Logs & System
+npm-debug.log*
+.DS_Store
+.vscode/

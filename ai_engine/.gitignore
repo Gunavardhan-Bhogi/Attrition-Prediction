@@ -1,0 +1,17 @@
+# Python Compiled files (Junk)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Local Data (Don't commit large datasets)
+*.csv
+*.xlsx
+
+# System
+.DS_Store
+.vscode/

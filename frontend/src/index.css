@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS to clean up Dashboard.jsx */
+@layer components {
+  /* 1. Layout Containers */
+  .main-container {
+    @apply min-h-screen bg-gray-50;
+  }
+  .nav-bar {
+    @apply bg-white shadow-sm;
+  }
+  .nav-wrapper {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .content-wrapper {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10;
+  }
+
+  /* 2. Cards */
+  .card {
+    @apply bg-white p-6 rounded-lg shadow mb-8;
+  }
+  /* Specific colored borders for summary cards */
+  .card-blue {
+    @apply card border-l-4 border-blue-500;
+  }
+  .card-red {
+    @apply card border-l-4 border-red-500;
+  }
+  .card-yellow {
+    @apply card border-l-4 border-yellow-500;
+  }
+
+  /* 3. Text & Headers */
+  .card-label {
+    @apply text-gray-500 text-sm font-medium uppercase;
+  }
+  .stat-number {
+    @apply text-3xl font-bold text-gray-800 mt-2;
+  }
+  .section-title {
+    @apply text-lg font-semibold text-gray-800 mb-4;
+  }
+
+  /* 4. Buttons & Inputs */
+  .btn-primary {
+    @apply px-6 py-2 rounded-md text-white font-medium bg-blue-600 hover:bg-blue-700 disabled:bg-gray-400 transition-colors;
+  }
+  .file-input {
+    @apply block w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100;
+  }
+
+  /* 5. Table Styles */
+  .table-header {
+    @apply px-6 py-3 text-left text-xs font-bold text-red-800 uppercase tracking-wider;
+  }
+  .table-cell {
+    @apply px-6 py-4 whitespace-nowrap text-sm text-gray-500;
+  }
+}
